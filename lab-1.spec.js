@@ -14,3 +14,5 @@ test('Login Automation', async ({ page }) => {
     console.log('logout button verified');
     console.log('Login Automation Test Completed');
 });
+
+//  npx.cmd playwright test tests/loginpage/test.spec.js --project=chromium --headed
